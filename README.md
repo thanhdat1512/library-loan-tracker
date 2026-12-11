@@ -10,7 +10,7 @@ Built with **React Native + Expo (TypeScript)**. All data is synthetic.
 
 **Repository:** https://github.com/thanhdat1512/library-loan-tracker
 
-**Live prototype:** `<paste your deployed URL here>`
+**Live prototype:** https://courageous-syrniki-95eeac.netlify.app
 
 ## Run it
 
