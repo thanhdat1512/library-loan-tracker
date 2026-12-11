@@ -8,6 +8,8 @@ Built with **React Native + Expo (TypeScript)**. All data is synthetic.
 - Prevents duplicate active loans
 - Data persists locally (AsyncStorage; localStorage on web), no network needed
 
+**Repository:** https://github.com/thanhdat1512/library-loan-tracker
+
 **Live prototype:** `<paste your deployed URL here>`
 
 ## Run it
