@@ -12,6 +12,10 @@ Built with **React Native + Expo (TypeScript)**. All data is synthetic.
 
 **Live prototype:** https://animated-starlight-911d37.netlify.app
 
+Scan with a phone camera to try it on a real device (no install needed):
+
+![QR code for the live demo](docs/screenshots/qr-live-demo.png)
+
 ## Run it
 
 ```bash
