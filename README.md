@@ -1,0 +1,41 @@
+# Library Loan Tracker (MOB-025)
+
+An **offline** mobile utility for a fictional community library ("Riverside Library").
+Built with **React Native + Expo (TypeScript)**. All data is synthetic.
+
+- Searchable mock catalogue of 30 books
+- Loan and return books, with due dates and automatic **overdue** status
+- Prevents duplicate active loans
+- Data persists locally (AsyncStorage; localStorage on web), no network needed
+
+**Live prototype:** `<paste your deployed URL here>`
+
+## Run it
+
+```bash
+npm install
+npm start          # then press w (web), a (Android emulator) or scan the QR with Expo Go
+npm test           # 51 unit tests
+npm run test:coverage
+npm run typecheck
+npm run build:web  # static site in ./dist (deploy to Vercel / Netlify)
+```
+
+## Project layout
+
+```
+App.tsx                      app shell: tabs, loan sheet, "today" refresh
+src/types.ts                 Book, Loan, Result
+src/data/books.ts            30 fictional books
+src/utils/dates.ts           date validation + arithmetic (calendar-date strings)
+src/logic/loans.ts           pure business rules (create/return/overdue/validate)
+src/logic/search.ts          search + status filter
+src/storage/loanStorage.ts   AsyncStorage + defensive parsing of stored data
+src/store/LoanContext.tsx    React context: state, hydration, persistence
+src/components, src/screens  UI
+__tests__                    Vitest unit tests
+docs/NOTES.md                implementation notes
+docs/screenshots             screenshots used in the presentation
+```
+
+See [docs/NOTES.md](docs/NOTES.md) for design decisions, acceptance-check results and limitations.

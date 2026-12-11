@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "library-loan-tracker",
+    "name": "Library Loan Tracker",
     "slug": "library-loan-tracker",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +19,9 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
     }
   }
 }
