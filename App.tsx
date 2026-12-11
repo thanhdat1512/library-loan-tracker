@@ -37,17 +37,7 @@ function Shell() {
       </View>
       {saveError && <Text style={styles.banner}>{saveError}</Text>}
 
-      <View style={styles.body}>
-        {!hydrated ? (
-          <ActivityIndicator style={{ marginTop: 60 }} color={colors.primary} />
-        ) : tab === 'books' ? (
-          <BookListScreen onOpenBook={setOpenId} />
-        ) : (
-          <LoansScreen mode={tab === 'active' ? 'active' : 'history'} onOpenBook={setOpenId} />
-        )}
-      </View>
-
-      <View style={[styles.tabs, { paddingBottom: Math.max(insets.bottom, 6) }]}>
+      <View style={styles.tabs}>
         {TABS.map((t) => (
           <Pressable key={t.key} style={styles.tab} onPress={() => setTab(t.key)} accessibilityRole="tab"
             accessibilityState={{ selected: tab === t.key }}>
@@ -56,6 +46,16 @@ function Shell() {
             </Text>
           </Pressable>
         ))}
+      </View>
+
+      <View style={styles.body}>
+        {!hydrated ? (
+          <ActivityIndicator style={{ marginTop: 60 }} color={colors.primary} />
+        ) : tab === 'books' ? (
+          <BookListScreen onOpenBook={setOpenId} />
+        ) : (
+          <LoansScreen mode={tab === 'active' ? 'active' : 'history'} onOpenBook={setOpenId} />
+        )}
       </View>
 
       <LoanSheet
@@ -108,7 +108,7 @@ const styles = StyleSheet.create({
   h2: { fontSize: 12, color: colors.muted, marginTop: 2 },
   banner: { backgroundColor: colors.overdueBg, color: colors.overdue, padding: 8, textAlign: 'center', fontSize: 13 },
   body: { flex: 1, width: '100%', maxWidth: 720, alignSelf: 'center' },
-  tabs: { flexDirection: 'row', backgroundColor: colors.card, borderTopWidth: 1, borderTopColor: colors.border },
+  tabs: { flexDirection: 'row', backgroundColor: colors.card, borderBottomWidth: 1, borderBottomColor: colors.border },
   tab: { flex: 1, minHeight: 48, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 },
   tabText: { fontSize: 13, color: colors.muted, fontWeight: '600', textAlign: 'center' },
   tabTextOn: { color: colors.primary, fontWeight: '800' },

@@ -56,7 +56,7 @@ Duplicates are blocked in three layers: (1) the UI shows *Return* instead of *Lo
 - "Today" refreshes when the app returns to the foreground and every minute, so overdue status stays correct overnight.
 
 ## 8. Small-screen behaviour
-Flexible layout (no fixed widths), `numberOfLines` on long titles, wrapping filter chips and buttons, 44 px+ touch targets, `KeyboardAvoidingView` and a scrollable bottom sheet for the form, safe-area insets, content capped at 720 px on wide screens. Checked at 375x812 in the browser; layout is fluid down to 320 px.
+Navigation tabs sit at the top (a hosting-provider badge can float over a bottom tab bar on phones). Flexible layout (no fixed widths), `numberOfLines` on long titles, wrapping filter chips and buttons, 44 px+ touch targets, `KeyboardAvoidingView` and a scrollable bottom sheet for the form, safe-area insets, content capped at 720 px on wide screens. Checked at 375x812 in the browser; layout is fluid down to 320 px.
 
 ## 9. Acceptance checks and results
 | Check from the brief | How tested | Result |

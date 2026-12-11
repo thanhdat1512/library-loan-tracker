@@ -16,6 +16,12 @@ Scan with a phone camera to try it on a real device (no install needed):
 
 ![QR code for the live demo](docs/screenshots/qr-live-demo.png)
 
+## Screenshots
+
+| Book list | Search | Invalid date | Overdue detail | Active loans |
+|---|---|---|---|---|
+| <img src="docs/screenshots/01-book-list.jpg" width="150"> | <img src="docs/screenshots/03-search.jpg" width="150"> | <img src="docs/screenshots/04-invalid-date.jpg" width="150"> | <img src="docs/screenshots/02-overdue-detail.jpg" width="150"> | <img src="docs/screenshots/06-active-loans.jpg" width="150"> |
+
 ## Run it
 
 ```bash
